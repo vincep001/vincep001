@@ -66,14 +66,13 @@
         width="400"
         alt="GitHub Stats"
       />
+    <td rowspan="2" align="center" valign="middle">
+      <img
+        src="https://github-stats-extended.vercel.app/api/top-langs/?username=vincep001&layout=normal&theme=tokyonight&hide_border=true&langs_count=10&card_width=300"
+        width="300"
+        alt="Top Languages"
+      />
     </td>
-     <td rowspan="2">
-    <img
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=vincep001&layout=normal&theme=tokyonight&hide_border=true&langs_count=10"
-    width="400"
-    alt="Top Languages"
-  />
-</td>
   </tr>
 
   <tr>
