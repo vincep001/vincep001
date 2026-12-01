@@ -54,37 +54,77 @@
 </p> -->
 
 
-
-
-
 <div align="center">
 
 ## 📊github stats
 
-
-
-<div align="center">
-
 <table>
   <tr>
     <td>
-      <img src="https://github-readme-stats.vercel.app/api?username=vincep001&theme=tokyonight&show_icons=true&hide_border=true&count_private=true" />
+      <img
+        src="https://github-stats-extended.vercel.app/api?username=vincep001&theme=tokyonight&show_icons=true&hide_border=true"
+        width="400"
+        alt="GitHub Stats"
+      />
     </td>
-    <td rowspan="2">     
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vincep001&layout=normal&theme=tokyonight&hide_border=true&langs_count=10" />
-    </td>
+     <td rowspan="2">
+    <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=vincep001&layout=normal&theme=tokyonight&hide_border=true&langs_count=10"
+    width="400"
+    alt="Top Languages"
+  />
+</td>
   </tr>
+
   <tr>
     <td>
-      <img src="https://streak-stats.demolab.com/?user=vincep001&theme=tokyonight&hide_border=true" />
+      <img
+        src="https://streak-stats.demolab.com/?user=vincep001&theme=tokyonight&hide_border=true"
+        width="400"
+        alt="GitHub Streak"
+      />
     </td>
   </tr>
 </table>
 
 </div>
 
-      
-</div>
+
+
+
+
+<!-- <div align="center">
+
+<table>
+  <tr>
+    <td>
+      <img
+        src="https://github-stats-extended.vercel.app/api?username=vincep001&theme=tokyonight&show_icons=true&hide_border=true"
+        width="400"
+        alt="GitHub Stats"
+      />
+    </td>
+    <td rowspan="2">
+      <img
+        src="https://github-stats-extended.vercel.app/api/top-langs/?username=vincep001&layout=compact&theme=tokyonight&hide_border=true&langs_count=10"
+        width="400"
+        alt="Top Languages"
+      />
+    </td>v
+  </tr>
+
+  <tr>
+    <td>
+      <img
+        src="https://streak-stats.demolab.com/?user=vincep001&theme=tokyonight&hide_border=true"
+        width="400"
+        alt="GitHub Streak"
+      />
+    </td>
+  </tr>
+</table>
+
+</div> -->
 
 
 
