@@ -31,7 +31,7 @@
 - 🎓 I'm a BSIT Student<br>
 - 💻 Interested in Programming and Web Development<br>
 - 🤖 Exploring AI and Automation<br>
-- ☁️ (currently)Learning google extensions<br>
+- ☁️ Learning google extensions<br>
 - 🎮 Roblox Gamer and Manga Reader<br>
 - 🚀 Always learning and building new projects if i have a free time<br>
 
